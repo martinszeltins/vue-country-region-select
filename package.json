@@ -1,5 +1,5 @@
 {
-  "name": "vue-country-region-select",
+  "name": "@martinszeltins/vue-country-region-select",
   "version": "1.0.0",
   "description": "A Country select component and Region select component for Vue.js. Work together and standalone.",
   "repository": "https://github.com/martinszeltins/vue-country-region-select",
